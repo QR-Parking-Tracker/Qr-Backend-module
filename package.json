@@ -1,0 +1,14 @@
+{
+  "name": "qr-backend-module",
+  "version": "1.0.0",
+  "description": "Express REST API and MySQL database setup for QR-Parking-Tracker",
+  "scripts": {
+    "setup": "node --env-file=.env database/setup.js",
+    "start": "node --env-file=.env server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mysql2": "^3.11.0",
+    "qrcode": "^1.5.4"
+  }
+}
